@@ -1,325 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Mir KIrdar Abbas | Data Analyst & Data Scientist</title>
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mir Kirdar Abbas | Data Analyst — Python, SQL, Power BI</title>
+<meta name="description" content="Data Analyst portfolio of Mir Kirdar Abbas: Python, SQL, Power BI and Excel. Fraud detection ML, logistics analytics dashboards and data projects.">
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--text:#e8eef7;--muted:#9fb0c7;--accent:#38bdf8;--accent2:#818cf8;--border:#1e2c47}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:12px}
+nav .logo{font-weight:800;font-size:1.1rem}nav .links a{margin-left:20px;color:var(--muted);font-size:.95rem}
+.hero{padding:64px 0 44px}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.12;margin:14px 0}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.12rem;max-width:720px}
+.btns{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;border:1px solid var(--border);color:var(--text)}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#06121f;border:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:44px 0 8px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.stat b{font-size:1.7rem;display:block}.stat span{color:var(--muted);font-size:.9rem}
+section{padding:44px 0}
+h2{font-size:1.8rem;margin-bottom:8px}.sub{color:var(--muted);margin-bottom:26px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:1.3rem}.card p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{background:#16233d;border:1px solid var(--border);color:#c7d7ee;padding:4px 11px;border-radius:999px;font-size:.8rem;font-weight:600}
+.metric{color:var(--accent);font-weight:700}
+.card .go{margin-top:auto;font-weight:700}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skill{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+.skill h3{margin-bottom:10px;font-size:1.05rem}.skill p{color:var(--muted);font-size:.95rem}
+.timeline{border-left:2px solid var(--border);padding-left:26px;display:grid;gap:30px}
+.timeline h3{font-size:1.15rem}.timeline .where{color:var(--accent);font-weight:600}
+.timeline p,.timeline li{color:var(--muted)}.timeline ul{margin-left:18px}
+.contact{background:linear-gradient(135deg,#10203c,#141b38);border:1px solid var(--border);border-radius:18px;padding:38px;text-align:center}
+footer{padding:30px 0 44px;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
 </head>
-
 <body>
+<div class="wrap">
+<nav>
+  <div class="logo">Mir Kirdar Abbas</div>
+  <div class="links"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">Portfolio</div>
+<header class="hero">
+  <p class="kicker">Data Analyst · Python · SQL · Power BI · Excel</p>
+  <h1>I turn raw data into <span class="grad">dashboards &amp; decisions.</span></h1>
+  <p class="lead">Computer Science (Data Science) graduate from Bengaluru building fraud-detection models, logistics analytics and BI dashboards. Open to remote data roles now, and Werkstudent data opportunities in Munich from March 2027.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">View Projects</a>
+    <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    <a class="btn" href="https://github.com/kirdar07" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>82%</b><span>FraudGuard AI model accuracy (4,000 test transactions)</span></div>
+    <div class="stat"><b>0.76</b><span>ROC-AUC on fraud classification</span></div>
+    <div class="stat"><b>4</b><span>End-to-end data &amp; ML projects</span></div>
+    <div class="stat"><b>2026</b><span>B.E. CSE — Data Science, New Horizon College of Engineering</span></div>
+  </div>
+</header>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-
-    <!-- HOME -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <p class="small-title">HELLO, I'M</p>
-
-            <h1>Mir KIrdar Abbas</h1>
-
-            <h2>Data Analyst | Data Scientist | Machine Learning</h2>
-
-            <p>
-                <p>
-    I am a Computer Science and Data Science student with an interest in
-    Data Analytics, Machine Learning and software development.
-</p>
-
-<p>
-    I enjoy working with real-world data, building analytical dashboards,
-    developing machine learning models and creating practical solutions
-    using Python, SQL and modern technologies.
-</p>
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">
-                    View My Projects
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
-                </a>
-                <a href="resume.pdf" class="btn secondary-btn" target="_blank">
-    View Resume
-</a>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-
-        <h2 class="section-title">About Me</h2>
-
-        <div class="about-content">
-
-            <p>
-                I am a Computer Science and Data Science student
-                interested in Data Analytics, Machine Learning and
-                Software Development.
-            </p>
-
-            <p>
-                I enjoy working with real-world datasets, building
-                analytical dashboards and developing machine learning
-                solutions that can solve practical problems.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <section id="skills" class="section">
-
-    <h2 class="section-title">Skills</h2>
-
-    <div class="skills-container">
-
-        <div class="skill-card">
-            <h3>Programming</h3>
-            <p>Python, Java, JavaScript, SQL</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Data Analytics</h3>
-            <p>Python, Pandas, NumPy, Matplotlib, Power BI, Excel</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Machine Learning</h3>
-            <p>Scikit-learn, Classification, Regression, Random Forest</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Databases</h3>
-            <p>MySQL, MongoDB, SQL, NoSQL</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Web Development</h3>
-            <p>HTML, CSS, JavaScript, React, Angular, Node.js</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Tools & Technologies</h3>
-            <p>Git, GitHub, VS Code, Streamlit, FastAPI</p>
-        </div>
-
-    </div>
-
+<section id="projects">
+  <h2>Featured Projects</h2>
+  <p class="sub">Real projects with code you can inspect — problem, approach, stack and results.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>🛡️ FraudGuard AI</h3>
+      <p><strong>Problem:</strong> flag fraudulent financial transactions before they clear.<br>
+      <strong>Approach:</strong> Random Forest classifier on transaction amount, device change, international flag, distance from home, merchant category and more — served in an interactive Streamlit dashboard with risk analysis by city and category.</p>
+      <p class="metric">82% accuracy · ROC-AUC ~0.76 · 4,000-transaction test set</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">Streamlit</span></div>
+      <a class="go" href="https://github.com/kirdar07/FraudGuard-AI" target="_blank" rel="noopener">View code on GitHub →</a>
+    </article>
+    <article class="card">
+      <h3>📦 Amazon Delivery Analytics</h3>
+      <p><strong>Problem:</strong> last-mile delivery teams need live visibility into delivery performance.<br>
+      <strong>Approach:</strong> real-time logistics analytics platform — FastAPI backend with REST APIs, PostgreSQL-ready SQL schema, Python/Pandas analytics layer and an Angular dashboard for delivery and transaction data.</p>
+      <p class="metric">Full-stack analytics: API + SQL schema + dashboard</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Angular</span></div>
+      <a class="go" href="https://github.com/kirdar07/amazon-delivery-analytics" target="_blank" rel="noopener">View code on GitHub →</a>
+    </article>
+    <article class="card">
+      <h3>🌆 SmartResilience</h3>
+      <p><strong>Problem:</strong> cities need environmental and resilience data in one place to plan for disasters.<br>
+      <strong>Approach:</strong> smart-city analytics platform combining environmental APIs with machine learning to surface sustainability and disaster-resilience insights.</p>
+      <p class="metric">Environmental data + ML insights platform</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Machine Learning</span><span class="tag">APIs</span></div>
+    </article>
+  </div>
 </section>
 
-<section id="projects" class="section">
-
-    <h2 class="section-title">Featured Projects</h2>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-
-            <h3>FraudGuard AI</h3>
-
-            <p>
-                AI-powered fraud detection system that analyzes financial
-                transactions and predicts the probability of fraudulent
-                activity using machine learning.
-            </p>
-
-            <div class="tech">
-                Python · Pandas · Scikit-learn · Streamlit · Machine Learning
-            </div>
-
-            <a href="https://github.com/kirdar07/FraudGuard-AI"
-               target="_blank">
-                View on GitHub →
-            </a>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <h3>Amazon Delivery Analytics</h3>
-
-            <p>
-                Real-time logistics analytics platform designed to analyze
-                delivery performance, transaction data and last-mile
-                logistics operations.
-            </p>
-
-            <div class="tech">
-                Python · SQL · FastAPI · Angular · Data Analytics
-            </div>
-
-            <a href="https://github.com/kirdar07/amazon-delivery-analytics" target="_blank">
-    View on GitHub →
-</a>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <h3>SmartResilience</h3>
-
-            <p>
-                Smart city analytics platform that analyzes environmental
-                and resilience data to support urban sustainability and
-                disaster-resilience insights.
-            </p>
-
-            <div class="tech">
-                Python · React · FastAPI · Machine Learning · APIs
-            </div>
-
-            <a href="#" target="_blank">
-                View Project →
-            </a>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <h3>HTrack</h3>
-
-            <p>
-                Mobile application combining BMI calculation and pedometer
-                functionality to provide users with basic health and
-                activity tracking features.
-            </p>
-
-            <div class="tech">
-                Flutter · Java · Mobile Development
-            </div>
-
-            <a href="https://github.com/kirdar07/htrack" target="_blank">
-    View on GitHub →
-</a>
-
-        </div>
-
-    </div>
-
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">Focused on the data analyst stack — with the engineering depth to ship what I analyse.</p>
+  <div class="skills">
+    <div class="skill"><h3>📊 Data Analytics &amp; BI</h3><p>Power BI, Excel, Pandas, NumPy, Matplotlib, dashboard design, KPI reporting</p></div>
+    <div class="skill"><h3>🗄️ SQL &amp; Databases</h3><p>SQL, MySQL, PostgreSQL, MongoDB — querying, schema design, data cleaning</p></div>
+    <div class="skill"><h3>🤖 Machine Learning</h3><p>Scikit-learn, classification, regression, Random Forest, model evaluation (ROC-AUC, F1)</p></div>
+    <div class="skill"><h3>💻 Programming &amp; Tools</h3><p>Python, Java, JavaScript, Git &amp; GitHub, VS Code, Streamlit, FastAPI</p></div>
+  </div>
 </section>
 
-
-    <section id="experience" class="section">
-
-    <h2 class="section-title">Experience</h2>
-
-    <div class="experience-card">
-
-        <h3>Software Development Intern</h3>
-
-        <h4>Grobstone Private Limited · Bangalore</h4>
-
-        <p>
-            Software Development Intern working on an e-commerce
-            platform for precious and semi-precious gemstones.
-        </p>
-
-        <ul>
-            <li>Worked on web application development and software features.</li>
-            <li>Worked with frontend and backend technologies.</li>
-            <li>Worked with databases and application functionality.</li>
-            <li>Participated in development, testing and debugging tasks.</li>
-        </ul>
-
+<section id="experience">
+  <h2>Experience &amp; Education</h2>
+  <p class="sub"></p>
+  <div class="timeline">
+    <div>
+      <h3>Software Development Intern</h3>
+      <p class="where">Grobstone Private Limited · Bengaluru</p>
+      <ul>
+        <li>Built web application features for an e-commerce platform for precious and semi-precious gemstones</li>
+        <li>Worked across frontend, backend and database functionality</li>
+        <li>Development, testing and debugging in a production codebase</li>
+      </ul>
     </div>
-
+    <div>
+      <h3>B.E. Computer Science &amp; Engineering — Data Science</h3>
+      <p class="where">New Horizon College of Engineering · Bengaluru · Graduated 2026</p>
+      <ul>
+        <li>Focus: Data Science, Machine Learning and Software Development</li>
+        <li>Projects in Python, SQL, machine learning and web technologies</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Next: M.Sc. Computer Science in Germany</h3>
+      <p class="where">Munich · March 2027 intake</p>
+      <p>Preparing through upGrad's Accelerated Pathway Program, studying German (A2) and Microsoft PL-300 Power BI certification.</p>
+    </div>
+  </div>
 </section>
 
-<!-- EDUCATION -->
-<section id="education" class="section">
-
-    <h2 class="section-title">Education</h2>
-
-    <div class="experience-card">
-
-        <h3>B.E. Computer Science and Engineering</h3>
-
-        <h4>Data Science · New Horizon College of Engineering</h4>
-
-        <p>
-            Bengaluru, India · Graduated: 2026
-        </p>
-
-        <ul>
-            <li>Focused on Data Science, Machine Learning and Software Development.</li>
-            <li>Developed projects involving Python, SQL, Machine Learning and web technologies.</li>
-            <li>Worked with data analysis, databases and modern software development tools.</li>
-        </ul>
-
+<section id="contact">
+  <div class="contact">
+    <h2>Let's Connect</h2>
+    <p class="sub" style="margin:8px auto 24px">Interested in data analytics, machine learning and dashboards that drive decisions? I'd love to talk.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="mailto:mirkirdarabbas@gmail.com">Email Me</a>
+      <a class="btn" href="https://github.com/kirdar07" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
     </div>
-
+  </div>
 </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-
-        <h2 class="section-title">Let's Connect</h2>
-
-        <p>
-            Interested in data analytics, machine learning and
-            software development.
-        </p>
-
-        <div class="contact-links">
-            
-
-            <a href="https://github.com/kirdar07"
-               target="_blank">
-                GitHub
-            </a>
-
-            <a href="https://www.linkedin.com/in/mirkirdar-abbas-77278029b/" target="_blank">
-    LinkedIn
-</a>
-
-            <a href="mailto:mirkirdarabbas@gmail.com">
-                Email
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-    <footer>
-
-        <p>
-            © 2026 Mir KIrdar Abbas. All Rights Reserved.
-        </p>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
+<footer>© 2026 Mir Kirdar Abbas · Built with HTML &amp; CSS · Hosted on GitHub Pages</footer>
+</div>
 </body>
 </html>
